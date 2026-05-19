@@ -1,0 +1,501 @@
+Age,Swiping_History,edu_ord,freq_ord,kids_Maybe,kids_No,kids_Yes,occ_Artist,occ_Business Owner,occ_Doctor,occ_Engineer,occ_Entrepreneur,occ_Social Media Influencer,occ_Student,occ_Teacher,int_Cooking,int_Hiking,int_Movies,int_Music,int_Reading,int_Sports,int_Travel,interest_count,ageband_0,ageband_1,ageband_2,ageband_3,swipeband_0,swipeband_1,swipeband_2,swipeband_3,engagement,Looking_For
+30,96,0,1,False,True,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,2.910032585152189,Casual Dating
+27,96,2,0,False,False,True,True,False,False,False,False,False,False,False,0,0,0,0,1,1,0,2,False,True,False,False,False,False,False,True,-0.8228802885405111,Friendship
+29,64,1,2,False,True,False,False,False,False,False,False,True,False,False,0,0,0,0,0,1,0,1,False,False,True,False,False,False,True,False,0.057949260431558125,Casual Dating
+29,67,3,2,False,True,False,False,False,True,False,False,False,False,False,0,0,0,0,1,0,0,1,False,False,True,False,False,False,True,False,0.15927403971667764,Marriage
+32,93,3,0,False,False,True,False,False,False,True,False,False,False,False,0,1,1,1,1,1,0,5,False,False,False,True,False,False,False,True,0.5769399920031115,Long-term Relationship
+25,38,2,0,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,True,False,False,-0.279917588338253,Marriage
+27,77,2,0,False,True,False,False,False,False,False,False,False,True,False,1,0,0,0,0,0,1,2,False,True,False,False,False,False,False,True,-1.464603890679602,Marriage
+21,87,1,2,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,0,1,6,True,False,False,False,False,False,False,True,3.336681001332046,Marriage
+33,6,0,0,True,False,False,False,False,False,False,False,True,False,False,1,0,1,1,1,1,0,5,False,False,False,True,True,False,False,False,-2.361478607265357,Friendship
+26,8,3,1,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,1,1,0,6,False,True,False,False,True,False,False,False,-0.5625426271542334,Long-term Relationship
+27,19,2,1,True,False,False,False,False,False,False,False,False,False,True,1,0,0,1,1,0,0,3,False,True,False,False,True,False,False,False,-1.6921634962708705,Friendship
+20,19,3,0,False,False,True,False,True,False,False,False,False,False,False,1,0,0,0,0,1,0,2,True,False,False,False,True,False,False,False,-3.4235496235252474,Friendship
+33,12,1,1,False,False,True,False,False,False,False,False,False,False,True,1,0,0,1,0,1,0,3,False,False,False,True,True,False,False,False,-1.9285879812694828,Casual Dating
+25,80,0,0,False,False,True,False,False,False,False,True,False,False,False,0,0,1,0,0,0,1,2,False,True,False,False,False,False,False,True,-1.3632791113944824,Friendship
+20,81,1,0,False,True,False,False,False,False,False,False,False,True,False,0,1,0,0,0,0,0,1,True,False,False,False,False,False,False,True,-1.82988587157569,Friendship
+30,97,1,0,True,False,False,True,False,False,False,False,False,False,False,1,0,0,0,0,0,0,1,False,False,True,False,False,False,False,True,-1.289487048721719,Marriage
+27,12,1,1,False,False,True,False,False,False,True,False,False,False,False,1,1,0,1,0,0,0,3,False,True,False,False,True,False,False,False,-1.9285879812694828,Friendship
+29,4,2,2,False,True,False,False,False,True,False,False,False,False,False,1,0,1,1,0,1,1,5,False,False,True,False,True,False,False,False,0.03298042116748917,Marriage
+31,32,2,2,False,False,True,False,True,False,False,False,False,False,False,0,0,1,0,0,1,0,2,False,False,True,False,False,True,False,False,-0.5224666986668035,Long-term Relationship
+24,13,3,2,False,False,True,False,False,False,False,True,False,False,False,1,1,0,0,0,1,0,3,False,True,False,False,True,False,False,False,-0.6638086141963134,Friendship
+31,5,1,1,True,False,False,False,False,False,True,False,False,False,False,1,0,0,0,0,0,0,1,False,False,True,False,True,False,False,False,-3.165775839487257,Friendship
+27,61,2,1,True,False,False,False,False,True,False,False,False,False,False,1,1,0,0,1,1,1,5,False,True,False,False,False,False,True,False,0.7271467869399655,Casual Dating
+22,55,1,2,False,True,False,True,False,False,False,False,False,False,False,0,1,0,0,1,0,1,3,True,False,False,False,False,False,True,False,0.7547382957953609,Friendship
+31,98,1,2,False,False,True,False,False,False,False,False,True,False,False,0,0,0,1,0,0,1,2,False,False,True,False,False,False,False,True,1.706678445605828,Casual Dating
+24,72,2,0,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,True,False,0.868429910226436,Casual Dating
+29,98,0,0,True,False,False,False,True,False,False,False,False,False,False,0,1,0,0,1,1,0,3,False,False,True,False,False,False,False,True,-0.25494874907418386,Friendship
+32,37,2,0,True,False,False,False,False,False,True,False,False,False,False,1,0,0,0,1,0,0,2,False,False,False,True,False,True,False,False,-2.81560094781453,Casual Dating
+20,52,0,2,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,2.6549402629485646,Marriage
+19,14,3,1,False,False,True,True,False,False,False,False,False,False,False,1,0,0,0,1,1,0,3,True,False,False,False,True,False,False,False,-1.8610381284127366,Long-term Relationship
+32,23,1,0,False,False,True,False,False,False,False,True,False,False,False,0,0,1,1,0,0,1,3,False,False,False,True,True,False,False,False,-2.7880682312021743,Casual Dating
+18,29,3,1,True,False,False,True,False,False,False,False,False,False,False,1,0,1,0,1,1,1,5,True,False,False,False,False,True,False,False,-0.353650858767977,Long-term Relationship
+30,28,3,1,False,False,True,False,False,False,False,False,False,True,False,1,0,0,0,1,0,1,3,False,False,True,False,False,True,False,False,-1.3881891584155117,Casual Dating
+20,74,2,0,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,0.9359797630831824,Friendship
+21,81,3,1,False,False,True,False,False,False,False,True,False,False,False,1,0,0,1,0,0,0,2,True,False,False,False,False,False,False,True,-0.09849974432131281,Casual Dating
+25,31,3,1,False,True,False,False,False,False,False,False,False,True,False,0,0,0,0,1,1,0,2,False,True,False,False,False,True,False,False,-1.7872460657399731,Long-term Relationship
+19,83,3,2,False,True,False,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,3.701962982228134,Friendship
+24,8,2,0,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,False,True,False,False,True,False,False,False,-1.293165381189449,Casual Dating
+26,85,1,1,False,True,False,False,False,False,False,True,False,False,False,0,0,1,1,0,1,0,3,False,True,False,False,False,False,False,True,0.536981648001761,Long-term Relationship
+24,52,3,1,False,False,True,False,False,False,False,True,False,False,False,0,1,0,1,1,1,0,4,False,True,False,False,False,False,True,False,-0.07720923752497413,Casual Dating
+19,12,0,2,True,False,False,False,False,False,False,False,True,False,False,0,0,1,1,0,0,0,2,True,False,False,False,True,False,False,False,-1.1979652272342676,Friendship
+24,88,1,0,False,False,True,False,False,False,False,False,True,False,False,0,1,1,1,1,0,1,5,False,True,False,False,False,False,False,True,0.40806535986124565,Casual Dating
+35,62,1,0,False,False,True,True,False,False,False,False,False,False,False,0,0,1,1,1,0,0,3,False,False,False,True,False,False,True,False,-1.4708461004956193,Marriage
+31,13,0,1,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,True,False,False,False,0.10671369159721356,Friendship
+34,2,2,2,False,True,False,False,False,True,False,False,False,False,False,1,1,1,0,1,1,1,6,False,False,False,True,True,False,False,False,0.4658122549203235,Marriage
+23,43,0,1,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,True,False,False,1.1199614844484094,Friendship
+20,9,1,2,False,True,False,False,False,False,False,False,False,False,True,0,0,1,1,0,0,1,3,True,False,False,False,True,False,False,False,-0.7989083199098063,Long-term Relationship
+33,92,0,2,True,False,False,False,False,False,False,False,False,True,False,0,1,0,1,0,1,0,3,False,False,False,True,False,False,False,True,2.004410573645169,Marriage
+30,49,0,1,False,True,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,0,6,False,False,True,False,False,True,False,False,0.8222293564090679,Casual Dating
+30,82,0,2,False,True,False,False,False,False,False,False,False,True,False,1,0,1,1,0,1,0,4,False,False,True,False,False,False,False,True,2.167042995971018,Casual Dating
+26,83,1,1,False,False,True,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,False,True,2.4709585415833377,Long-term Relationship
+33,79,1,0,False,False,True,False,False,False,False,True,False,False,False,1,1,0,1,1,0,0,4,False,False,False,True,False,False,False,True,-0.39629066460369394,Long-term Relationship
+35,26,0,0,False,True,False,False,False,True,False,False,False,False,False,0,0,1,0,0,0,1,2,False,False,False,True,False,True,False,False,-3.187125138526635,Long-term Relationship
+18,66,3,0,True,False,False,False,False,False,False,False,False,False,True,0,0,0,1,1,0,0,2,True,False,False,False,False,False,True,False,-1.8361280813917071,Friendship
+27,25,2,0,False,True,False,False,False,False,True,False,False,False,False,0,1,0,0,0,0,1,2,False,True,False,False,True,False,False,False,-3.2209000649550084,Long-term Relationship
+28,96,0,2,False,False,True,True,False,False,False,False,False,False,False,1,0,1,1,1,1,1,6,False,False,True,False,False,False,False,True,3.640655339187405,Marriage
+18,88,2,2,True,False,False,False,False,True,False,False,False,False,False,0,0,0,0,0,0,1,1,True,False,False,False,False,False,False,True,0.8685474947125151,Casual Dating
+28,26,0,2,False,True,False,False,False,False,False,True,False,False,False,1,0,1,0,0,0,0,2,False,False,True,False,False,True,False,False,-0.7251162572370426,Friendship
+33,24,3,2,False,False,True,False,False,True,False,False,False,False,False,0,1,1,1,1,1,1,6,False,False,False,True,True,False,False,False,1.208860636344534,Friendship
+34,11,3,0,False,False,True,True,False,False,False,False,False,False,False,0,0,1,0,0,1,0,2,False,False,False,True,True,False,False,False,-3.693749034952233,Casual Dating
+35,80,0,0,True,False,False,False,False,False,False,True,False,False,False,1,1,0,0,1,1,1,5,False,False,False,True,False,False,False,True,0.1378659484342601,Long-term Relationship
+34,13,2,1,True,False,False,False,True,False,False,False,False,False,False,1,1,0,1,0,1,1,5,False,False,False,True,True,False,False,False,-0.8940496816219481,Friendship
+30,83,0,2,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,3.701962982228134,Friendship
+21,18,3,1,False,True,False,False,False,False,True,False,False,False,False,0,0,1,0,0,0,0,1,True,False,False,False,True,False,False,False,-2.7267017959184052,Long-term Relationship
+25,59,3,0,False,True,False,False,True,False,False,False,False,False,False,1,1,0,1,0,1,1,5,False,True,False,False,False,False,True,False,-0.5714075065615771,Casual Dating
+29,100,3,0,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,1.8141278502208857,Marriage
+32,21,1,2,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,True,False,False,False,1.6079175436689952,Long-term Relationship
+33,64,1,2,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,0,1,6,False,False,False,True,False,False,True,False,2.5598576934794623,Marriage
+34,40,2,1,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,True,False,False,1.0186367051632899,Long-term Relationship
+31,40,1,0,True,False,False,False,False,False,False,False,False,True,False,1,1,1,1,0,1,1,6,False,False,True,False,False,True,False,False,-0.7127494220910872,Friendship
+22,83,0,2,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,0,6,True,False,False,False,False,False,False,True,3.201581295618553,Long-term Relationship
+30,90,3,1,False,False,True,False,False,False,False,True,False,False,False,0,1,1,1,1,1,1,6,False,False,True,False,False,False,False,True,2.2070013399723694,Casual Dating
+27,77,2,1,True,False,False,False,True,False,False,False,False,False,False,1,1,1,0,1,1,1,6,False,True,False,False,False,False,False,True,1.7679272964035175,Friendship
+25,43,1,1,True,False,False,False,True,False,False,False,False,False,False,0,1,0,1,0,1,0,3,False,True,False,False,False,True,False,False,-0.8815652619899137,Long-term Relationship
+31,70,2,2,False,True,False,False,False,False,True,False,False,False,False,1,1,0,0,1,1,1,5,False,False,True,False,False,False,True,False,2.2621255654401207,Friendship
+28,95,1,2,False,True,False,False,False,False,False,True,False,False,False,1,1,0,0,1,1,1,5,False,False,True,False,False,False,False,True,3.106498726149451,Long-term Relationship
+32,84,2,1,True,False,False,False,True,False,False,False,False,False,False,0,1,1,1,0,0,1,4,False,False,False,True,False,False,False,True,1.0035884081829685,Friendship
+35,8,0,1,False,False,True,False,False,True,False,False,False,False,False,1,1,0,0,1,1,0,4,False,False,False,True,True,False,False,False,-1.563306000373395,Long-term Relationship
+25,98,3,2,True,False,False,False,False,True,False,False,False,False,False,0,0,1,0,1,0,1,3,False,True,False,False,False,False,False,True,2.2070601322154086,Casual Dating
+23,80,2,2,True,False,False,False,False,False,False,False,False,True,False,1,0,1,0,1,1,0,4,False,True,False,False,False,False,False,True,2.099493143114272,Marriage
+31,69,1,0,True,False,False,False,False,False,False,True,False,False,False,0,1,0,1,1,1,1,5,False,False,True,False,False,False,True,False,-0.2336582422778452,Marriage
+20,18,3,1,False,False,True,False,False,False,False,False,False,False,True,1,1,0,1,0,1,0,4,True,False,False,False,True,False,False,False,-1.2255567360896629,Friendship
+34,67,2,0,False,False,True,False,False,False,False,True,False,False,False,0,0,0,0,1,0,0,1,False,False,False,True,False,False,True,False,-2.302734841572915,Long-term Relationship
+23,45,3,1,False,True,False,False,False,False,False,True,False,False,False,1,0,1,0,1,1,1,5,False,True,False,False,False,True,False,False,0.18674796408599426,Marriage
+18,68,1,2,False,True,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,3.195339085802536,Marriage
+25,21,1,0,False,False,True,False,False,False,False,False,False,True,False,0,0,0,1,0,0,1,2,False,True,False,False,True,False,False,False,-3.3559997706685016,Marriage
+25,91,1,0,False,True,False,False,True,False,False,False,False,False,False,1,0,1,0,1,1,1,5,False,True,False,False,False,False,False,True,0.5093901391463653,Long-term Relationship
+25,23,3,1,True,False,False,False,False,False,False,False,False,False,True,0,1,0,0,0,1,0,2,False,True,False,False,True,False,False,False,-2.057445477166959,Casual Dating
+24,47,2,2,False,False,True,True,False,False,False,False,False,False,False,0,1,0,1,0,0,1,3,False,True,False,False,False,True,False,False,0.48453888436837544,Friendship
+23,19,0,1,False,False,True,False,False,False,True,False,False,False,False,1,0,1,1,1,1,1,6,False,True,False,False,True,False,False,False,-0.19101843644212801,Marriage
+25,0,3,1,False,True,False,False,False,False,False,False,False,True,False,1,1,1,1,0,1,0,5,False,True,False,False,True,False,False,False,-1.3331237251907997,Marriage
+24,98,0,1,False,False,True,False,False,False,False,False,False,True,False,1,0,0,0,0,1,1,3,False,True,False,False,False,False,False,True,0.9760556915706126,Friendship
+22,20,3,1,True,False,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,True,False,False,False,True,False,False,False,0.3431381765958259,Marriage
+34,62,1,2,False,True,False,False,False,False,True,False,False,False,False,1,0,0,0,0,0,0,1,False,False,False,True,False,False,True,False,-0.009600592425188292,Long-term Relationship
+24,81,3,1,True,False,False,False,False,False,False,False,False,True,False,0,0,0,0,0,1,1,2,False,True,False,False,False,False,False,True,-0.09849974432131281,Friendship
+31,91,1,2,True,False,False,False,False,False,False,False,False,True,False,0,1,0,1,0,1,0,3,False,False,True,False,False,False,False,True,1.9706356472167963,Long-term Relationship
+32,97,0,1,False,False,True,False,False,False,False,False,True,False,False,0,1,0,0,1,0,1,3,False,False,False,True,False,False,False,True,0.9422807651422392,Long-term Relationship
+29,48,2,2,False,True,False,True,False,False,False,False,False,False,False,0,0,0,1,0,0,0,1,False,False,True,False,False,True,False,False,-0.4824495624224132,Friendship
+21,21,3,2,True,False,False,False,False,False,True,False,False,False,False,0,1,0,0,0,0,1,2,True,False,False,False,True,False,False,False,-0.8939908893789088,Marriage
+33,97,1,0,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,1.712803070935766,Casual Dating
+21,52,3,1,False,False,True,False,False,False,False,False,False,False,True,0,1,0,0,1,1,0,3,True,False,False,False,False,False,True,False,-0.5775909241345549,Marriage
+35,20,2,0,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,True,False,False,False,-0.8878662640489705,Long-term Relationship
+32,17,2,2,True,False,False,False,False,False,False,True,False,False,False,1,1,1,0,0,1,1,5,False,False,False,True,True,False,False,False,0.472054464736341,Friendship
+21,84,0,0,False,True,False,True,False,False,False,False,False,False,False,1,0,1,1,1,1,1,6,True,False,False,False,False,False,False,True,0.7733473407573336,Casual Dating
+31,82,0,2,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,3.6681880557997606,Casual Dating
+27,64,2,2,False,True,False,False,True,False,False,False,False,False,False,1,1,1,0,1,0,1,5,False,True,False,False,False,False,True,False,2.0594760068698816,Casual Dating
+22,100,3,0,False,True,False,False,False,False,False,False,True,False,False,1,0,0,0,0,0,1,2,True,False,False,False,False,False,False,True,-0.6877805828270183,Marriage
+29,82,0,0,True,False,False,False,False,False,False,True,False,False,False,1,1,1,0,1,1,1,6,False,False,True,False,False,False,False,True,0.7057974879005872,Friendship
+24,87,0,0,True,False,False,True,False,False,False,False,False,False,False,1,1,0,1,0,0,1,4,False,True,False,False,False,False,False,True,-0.12609125317670827,Friendship
+19,85,0,2,False,True,False,False,False,False,True,False,False,False,False,0,0,1,0,1,0,1,3,True,False,False,False,False,False,False,True,1.7679860886465568,Marriage
+22,42,2,1,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,0,0,1,5,True,False,False,False,False,True,False,False,0.08542318480087469,Casual Dating
+22,91,0,2,False,True,False,False,False,False,False,False,False,True,False,1,0,0,1,1,1,1,5,True,False,False,False,False,False,False,True,2.971399020435958,Marriage
+19,23,1,0,True,False,False,False,False,False,False,False,True,False,False,0,0,0,1,1,0,0,2,True,False,False,False,True,False,False,False,-3.288449917811755,Marriage
+25,86,3,2,False,True,False,False,False,False,False,False,True,False,False,1,0,1,1,1,1,1,6,False,True,False,False,False,False,False,True,3.3029060749036727,Long-term Relationship
+30,36,3,1,False,True,False,False,False,True,False,False,False,False,False,1,0,1,1,1,1,0,5,False,False,True,False,False,True,False,False,-0.11722637376936457,Casual Dating
+25,99,3,1,True,False,False,False,False,False,False,False,False,True,False,0,0,1,0,1,0,0,2,False,True,False,False,False,False,False,True,0.5094489313894048,Long-term Relationship
+28,90,1,2,False,False,True,False,False,True,False,False,False,False,False,1,1,0,1,1,1,1,6,False,False,True,False,False,False,False,True,3.4380057806171656,Long-term Relationship
+23,71,2,0,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,0,1,6,False,True,False,False,False,False,True,False,0.334273297188482,Casual Dating
+22,75,2,1,True,False,False,False,False,False,False,True,False,False,False,0,0,1,0,1,0,1,3,True,False,False,False,False,False,True,False,0.19923238371802876,Marriage
+32,13,2,1,False,False,True,False,False,False,False,False,True,False,False,1,0,1,1,1,0,0,4,False,False,False,True,True,False,False,False,-1.3944313682315288,Long-term Relationship
+24,63,0,2,False,False,True,False,False,True,False,False,False,False,False,1,1,0,1,1,1,1,6,False,True,False,False,False,False,True,False,2.526082767051089,Long-term Relationship
+22,39,1,2,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,0,0,1,5,True,False,False,False,False,True,False,False,1.2151028461605513,Casual Dating
+26,50,3,0,False,True,False,False,False,False,True,False,False,False,False,0,1,1,0,0,0,1,3,False,True,False,False,False,True,False,False,-1.8761452176360978,Marriage
+29,77,1,2,False,True,False,False,False,False,False,False,True,False,False,0,1,1,0,0,0,0,2,False,False,True,False,False,False,False,True,0.9974049906099904,Long-term Relationship
+24,25,3,2,True,False,False,False,False,False,False,False,False,True,False,1,1,0,1,0,0,1,4,False,True,False,False,True,False,False,False,0.24187218955374573,Long-term Relationship
+26,4,2,2,False,True,False,False,False,False,False,False,True,False,False,1,0,1,1,1,1,0,5,False,True,False,False,True,False,False,False,0.03298042116748917,Marriage
+22,29,0,0,True,False,False,False,False,False,False,False,False,False,True,0,0,0,1,1,1,0,3,True,False,False,False,False,True,False,False,-2.5854186726319353,Marriage
+30,26,1,1,True,False,False,False,True,False,False,False,False,False,False,0,0,0,0,0,1,1,2,False,False,True,False,False,True,False,False,-1.9561206978818388,Marriage
+26,75,3,0,False,True,False,False,False,False,False,False,False,True,False,0,0,0,1,1,1,0,3,False,True,False,False,False,False,True,False,-1.0317720569267674,Marriage
+32,28,2,1,False,True,False,False,False,False,True,False,False,False,False,1,1,1,0,1,1,1,6,False,False,False,True,False,True,False,False,0.11295590141323064,Long-term Relationship
+32,100,3,2,False,True,False,True,False,False,False,False,False,False,False,0,0,0,0,0,0,1,1,False,False,False,True,False,False,False,True,1.2738466118529932,Long-term Relationship
+29,42,1,1,True,False,False,True,False,False,False,False,False,False,False,1,0,0,0,0,0,1,2,False,False,True,False,False,True,False,False,-1.4157218750278677,Friendship
+25,27,3,2,True,False,False,False,False,False,False,False,False,True,False,1,1,1,1,0,0,1,5,False,True,False,False,False,True,False,False,0.809803729020073,Casual Dating
+26,55,3,0,False,True,False,False,False,False,False,False,False,False,True,0,0,0,0,0,0,1,1,False,True,False,False,False,False,True,False,-2.7080339587133935,Marriage
+34,33,1,0,True,False,False,False,True,False,False,False,False,False,False,1,1,1,0,1,1,1,6,False,False,False,True,False,True,False,False,-0.9491739070896997,Marriage
+35,80,2,0,True,False,False,False,False,True,False,False,False,False,False,1,1,0,0,1,0,1,4,False,False,False,True,False,False,False,True,-0.36251573817532073,Friendship
+33,69,0,2,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,True,False,3.2291140122309088,Long-term Relationship
+25,98,2,1,True,False,False,False,False,True,False,False,False,False,False,0,0,0,0,0,1,1,2,False,True,False,False,False,False,False,True,0.47567400496103174,Long-term Relationship
+22,78,2,1,True,False,False,False,True,False,False,False,False,False,False,1,0,0,0,0,0,0,1,True,False,False,False,False,False,False,True,-0.7002062102160134,Long-term Relationship
+28,3,1,1,False,True,False,False,False,False,False,False,True,False,False,0,1,0,0,0,0,0,1,False,False,True,False,True,False,False,False,-3.2333256923440032,Casual Dating
+20,20,1,0,True,False,False,False,False,False,False,True,False,False,False,0,0,0,1,0,1,0,2,True,False,False,False,True,False,False,False,-3.3897746970968745,Casual Dating
+32,55,3,2,False,False,True,False,False,False,False,False,False,True,False,0,0,0,1,0,1,1,3,False,False,False,True,False,False,True,False,0.7547382957953609,Long-term Relationship
+27,5,3,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,0,1,6,False,True,False,False,True,False,False,False,0.5671370342054433,Marriage
+33,31,1,1,False,False,True,False,False,False,False,False,False,True,False,0,1,1,1,1,1,1,6,False,False,False,True,False,True,False,False,0.21428068069835016,Casual Dating
+32,87,1,2,False,True,False,False,True,False,False,False,False,False,False,0,1,1,1,1,1,1,6,False,False,False,True,False,False,False,True,3.336681001332046,Long-term Relationship
+32,49,2,0,False,False,True,True,False,False,False,False,False,False,False,1,1,0,1,1,0,0,4,False,False,False,True,False,True,False,False,-1.40953845745489,Long-term Relationship
+24,97,2,2,True,False,False,False,False,False,False,True,False,False,False,0,0,0,0,1,0,1,2,False,True,False,False,False,False,False,True,1.6729035191774546,Long-term Relationship
+34,66,1,2,False,True,False,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,True,False,3.1277892329457893,Friendship
+21,47,2,1,False,True,False,False,False,False,False,False,True,False,False,1,0,0,0,1,1,1,4,True,False,False,False,False,True,False,False,-0.24608386966684015,Friendship
+25,87,0,2,False,False,True,False,False,True,False,False,False,False,False,0,1,1,0,1,1,1,5,False,True,False,False,False,False,False,True,2.8362993147224653,Long-term Relationship
+31,91,3,1,False,False,True,True,False,False,False,False,False,False,False,1,1,1,0,1,1,1,6,False,False,True,False,False,False,False,True,2.2407762664007427,Long-term Relationship
+19,65,2,1,True,False,False,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,1.86300986587262,Friendship
+18,90,2,1,True,False,False,False,False,False,True,False,False,False,False,1,0,1,0,0,0,1,3,True,False,False,False,False,False,False,True,0.7058562801436269,Casual Dating
+25,66,1,0,False,True,False,True,False,False,False,False,False,False,False,1,0,0,0,0,0,0,1,False,True,False,False,False,False,True,False,-2.3365097680012883,Marriage
+34,92,2,2,True,False,False,False,False,False,False,False,True,False,False,0,1,0,0,0,0,0,1,False,False,False,True,False,False,False,True,1.0036472004260075,Long-term Relationship
+33,54,0,1,True,False,False,True,False,False,False,False,False,False,False,1,1,0,0,1,0,1,4,False,False,False,True,False,False,True,False,-0.009659384668227716,Casual Dating
+33,62,0,2,False,True,False,True,False,False,False,False,False,False,False,0,0,1,0,0,0,1,2,False,False,False,True,False,False,True,False,0.49078109418439264,Long-term Relationship
+25,1,1,2,False,False,True,False,False,False,False,False,False,True,False,1,0,1,1,0,0,1,4,False,True,False,False,True,False,False,False,-0.5687260447272111,Long-term Relationship
+21,78,0,0,False,False,True,False,True,False,False,False,False,False,False,0,0,0,1,1,0,1,3,True,False,False,False,False,False,False,True,-0.9304472776416479,Long-term Relationship
+21,42,0,2,False,False,True,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,True,False,False,2.3171909986648327,Friendship
+29,74,1,2,False,False,True,False,False,True,False,False,False,False,False,0,1,0,1,1,1,1,5,False,False,True,False,False,False,True,False,2.3972252711536135,Casual Dating
+27,56,2,0,False,False,True,False,True,False,False,False,False,False,False,1,0,1,1,1,1,1,6,False,True,False,False,False,False,True,False,-0.17235059923711604,Casual Dating
+32,85,2,2,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,3.76951283508488,Marriage
+20,25,0,0,True,False,False,False,False,True,False,False,False,False,False,1,1,0,1,0,0,1,4,True,False,False,False,True,False,False,False,-2.220136691735847,Friendship
+27,45,1,2,False,False,True,True,False,False,False,False,False,False,False,1,0,1,1,0,1,1,5,False,True,False,False,False,True,False,False,1.4177524047307906,Friendship
+30,39,0,0,False,False,True,False,False,False,False,True,False,False,False,0,0,0,1,0,0,0,1,False,False,True,False,False,True,False,False,-3.248432781567365,Marriage
+23,47,3,1,True,False,False,False,False,True,False,False,False,False,False,1,0,1,1,0,1,1,5,False,True,False,False,False,True,False,False,0.2542978169427407,Long-term Relationship
+28,74,2,2,False,False,True,True,False,False,False,False,False,False,False,1,1,0,1,1,1,1,6,False,False,True,False,False,False,True,False,2.897606957763194,Long-term Relationship
+20,58,0,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,2.857589821518804,Casual Dating
+18,91,3,2,True,False,False,False,False,False,True,False,False,False,False,0,0,0,0,0,1,0,1,True,False,False,False,False,False,False,True,0.9698722739976346,Marriage
+18,12,2,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,True,False,False,False,1.3039432058136364,Friendship
+24,66,3,2,True,False,False,False,False,False,True,False,False,False,False,0,0,1,0,0,0,0,1,False,True,False,False,False,False,True,False,0.12549911328830432,Long-term Relationship
+22,7,1,1,False,False,True,False,True,False,False,False,False,False,False,1,1,1,0,1,1,1,6,True,False,False,False,True,False,False,False,-0.5963175535826065,Friendship
+22,26,2,0,False,False,True,False,False,False,False,False,False,True,False,0,0,1,1,1,1,1,5,True,False,False,False,False,True,False,False,-1.6859800786978927,Long-term Relationship
+21,33,2,2,False,True,False,False,False,False,False,True,False,False,False,1,1,0,1,0,1,0,4,True,False,False,False,False,True,False,False,0.5120716009807313,Marriage
+25,58,1,0,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,True,False,0.3955809402292112,Casual Dating
+26,43,2,2,False,True,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,0,6,False,True,False,False,False,True,False,False,1.8505842384836249,Friendship
+26,13,0,1,False,False,True,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,True,False,False,False,0.10671369159721356,Long-term Relationship
+28,89,0,1,True,False,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,2.6736081001535767,Casual Dating
+32,1,0,2,False,True,False,False,False,False,False,True,False,False,False,0,1,0,0,0,0,0,1,False,False,False,True,True,False,False,False,-2.0698711045559537,Long-term Relationship
+31,84,1,1,True,False,False,False,False,False,False,False,False,False,True,1,0,0,1,0,0,1,3,False,False,True,False,False,False,False,True,0.5032067215733876,Casual Dating
+25,34,3,0,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,True,False,False,-0.4150172940517458,Casual Dating
+30,24,0,2,False,False,True,False,False,False,False,False,False,True,False,0,0,1,1,0,1,1,4,False,False,True,False,True,False,False,False,0.20809726312537252,Marriage
+23,31,0,2,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,False,True,False,False,False,True,False,False,1.9456668079527273,Casual Dating
+32,78,0,0,False,False,True,True,False,False,False,False,False,False,False,0,1,0,0,0,0,1,2,False,False,False,True,False,False,False,True,-1.4308289642512286,Marriage
+35,40,1,2,False,True,False,False,False,False,True,False,False,False,False,1,1,0,1,1,1,1,6,False,False,False,True,False,True,False,False,1.7492594591985053,Casual Dating
+27,83,1,0,True,False,False,False,False,False,True,False,False,False,False,0,1,0,1,1,0,1,4,False,True,False,False,False,False,False,True,-0.2611909588902011,Casual Dating
+30,33,3,2,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,1,0,1,6,False,False,True,False,False,True,False,False,1.512834974199893,Long-term Relationship
+29,28,3,0,False,True,False,False,False,False,False,False,False,True,False,0,0,0,0,1,0,0,1,False,False,True,False,False,True,False,False,-3.6199569722794696,Casual Dating
+34,96,2,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,4.141037025796986,Marriage
+26,17,2,0,False,True,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,True,False,False,False,-0.98919104333409,Casual Dating
+21,23,3,1,False,True,False,True,False,False,False,False,False,False,False,0,0,1,0,0,0,0,1,True,False,False,False,True,False,False,False,-2.5578271637765395,Long-term Relationship
+29,8,3,0,False,True,False,False,False,False,True,False,False,False,False,0,0,1,0,0,1,0,2,False,False,True,False,True,False,False,False,-3.795073814237353,Friendship
+24,5,1,2,False,True,False,False,False,False,False,False,False,False,True,0,0,1,0,0,0,0,1,False,True,False,False,True,False,False,False,-1.9347713988424609,Long-term Relationship
+30,24,2,1,True,False,False,False,False,False,False,True,False,False,False,0,0,1,0,0,0,0,1,False,False,True,False,True,False,False,False,-2.524052237348166,Marriage
+31,5,0,1,True,False,False,False,False,False,True,False,False,False,False,1,0,0,1,1,1,1,5,False,False,True,False,True,False,False,False,-1.1642490930489338,Casual Dating
+31,67,2,0,False,True,False,False,False,True,False,False,False,False,False,0,1,1,0,1,1,1,5,False,False,True,False,False,False,True,False,-0.3012080951345916,Casual Dating
+23,52,1,2,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,0,1,6,False,True,False,False,False,False,True,False,2.154558576338984,Long-term Relationship
+31,10,0,0,False,True,False,False,True,False,False,False,False,False,False,0,1,1,0,0,0,0,2,False,False,True,False,True,False,False,False,-3.7275239613806064,Friendship
+26,86,2,2,False,False,True,False,False,False,False,False,False,True,False,0,1,0,1,1,1,1,5,False,True,False,False,False,False,False,True,2.802524388294092,Friendship
+28,74,1,0,False,True,False,False,False,False,False,True,False,False,False,1,0,0,1,0,0,0,2,False,False,True,False,False,False,True,False,-1.5659286699647215,Casual Dating
+33,30,1,1,False,False,True,False,True,False,False,False,False,False,False,1,0,1,0,1,1,1,5,False,False,False,True,False,True,False,False,-0.3198759323396038,Casual Dating
+23,37,3,2,True,False,False,False,True,False,False,False,False,False,False,1,1,1,1,1,0,1,6,False,True,False,False,False,True,False,False,1.6479346799133858,Friendship
+34,52,3,1,True,False,False,False,False,True,False,False,False,False,False,1,0,0,0,0,1,0,2,False,False,False,True,False,False,True,False,-1.0779726107441356,Marriage
+34,59,2,2,False,True,False,False,False,True,False,False,False,False,False,1,0,1,1,0,1,0,4,False,False,False,True,False,False,True,False,1.3902196881184345,Friendship
+22,40,2,2,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,True,False,False,False,False,True,False,False,2.249641145808086,Marriage
+29,82,2,1,True,False,False,False,False,False,False,False,False,False,True,1,1,1,1,0,1,1,6,False,False,True,False,False,False,False,True,1.9368019285453835,Casual Dating
+35,5,0,2,False,False,True,True,False,False,False,False,False,False,False,1,0,1,0,1,0,1,4,False,False,False,True,True,False,False,False,-0.43362633901371833,Long-term Relationship
+34,41,2,1,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,0,6,False,False,False,True,False,True,False,False,0.5520299449820822,Friendship
+19,88,2,0,True,False,False,False,False,False,True,False,False,False,False,1,0,0,0,0,1,0,2,True,False,False,False,False,False,False,True,-1.0930796999674968,Long-term Relationship
+24,81,2,0,False,True,False,False,False,True,False,False,False,False,False,0,0,1,1,0,1,0,3,False,True,False,False,False,False,False,True,-0.8291224983565283,Long-term Relationship
+28,56,1,0,False,True,False,False,False,False,False,True,False,False,False,0,0,1,0,1,0,0,2,False,False,True,False,False,False,True,False,-2.1738773456754394,Casual Dating
+25,21,1,0,False,False,True,False,False,True,False,False,False,False,False,1,1,1,1,0,1,1,6,False,True,False,False,True,False,False,False,-1.3544730242301783,Marriage
+26,12,0,1,False,False,True,False,False,False,True,False,False,False,False,0,0,0,0,0,1,0,1,False,True,False,False,True,False,False,False,-2.9293513544886447,Long-term Relationship
+32,38,1,0,False,False,True,True,False,False,False,False,False,False,False,0,0,1,0,0,0,0,1,False,False,False,True,False,True,False,False,-3.282207707995738,Casual Dating
+20,43,3,1,True,False,False,False,False,False,True,False,False,False,False,1,0,0,1,1,0,1,4,True,False,False,False,False,True,False,False,-0.381183575380333,Long-term Relationship
+32,9,0,1,False,False,True,False,False,False,False,True,False,False,False,1,0,0,0,0,1,0,2,False,False,False,True,True,False,False,False,-2.5302944471641835,Long-term Relationship
+22,36,2,1,False,True,False,False,False,False,False,False,False,True,False,0,0,1,1,1,1,1,5,True,False,False,False,False,True,False,False,-0.11722637376936457,Casual Dating
+29,83,1,1,False,False,True,False,True,False,False,False,False,False,False,1,0,0,0,0,0,0,1,False,False,True,False,False,False,False,True,-0.5313315780741472,Casual Dating
+23,23,3,0,False,True,False,False,True,False,False,False,False,False,False,0,1,1,1,0,0,1,4,False,True,False,False,True,False,False,False,-2.2876865445925936,Casual Dating
+25,72,1,2,False,True,False,False,False,False,False,True,False,False,False,0,0,1,0,0,0,1,2,False,True,False,False,False,False,True,False,0.8285303584681247,Friendship
+34,43,1,0,True,False,False,True,False,False,False,False,False,False,False,1,1,0,1,1,0,0,4,False,False,False,True,False,True,False,False,-1.6121880160251292,Casual Dating
+31,38,3,0,False,True,False,False,False,False,False,True,False,False,False,0,0,1,0,1,0,0,2,False,False,True,False,False,True,False,False,-2.781826021386157,Casual Dating
+35,95,3,1,False,True,False,False,False,False,False,False,False,False,True,0,1,0,1,0,1,1,4,False,False,False,True,False,False,False,True,1.3751125988950736,Long-term Relationship
+24,20,3,2,False,True,False,False,False,False,True,False,False,False,False,0,0,0,1,0,0,1,2,False,True,False,False,True,False,False,False,-0.9277658158072819,Friendship
+33,53,3,1,False,False,True,False,False,False,False,False,False,True,False,1,1,1,1,1,0,0,5,False,False,False,True,False,False,True,False,0.4569473755129799,Marriage
+31,83,1,1,False,True,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,2.4709585415833377,Casual Dating
+33,18,0,0,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,True,False,False,False,-0.9554161169057167,Marriage
+23,27,2,1,False,False,True,False,False,True,False,False,False,False,False,1,1,1,0,1,1,1,6,False,True,False,False,False,True,False,False,0.07918097498485743,Long-term Relationship
+23,63,1,1,False,True,False,False,False,False,False,True,False,False,False,1,1,0,0,1,0,1,4,False,True,False,False,False,False,True,False,0.2943149531871311,Marriage
+20,58,1,2,True,False,False,False,True,False,False,False,False,False,False,0,0,0,1,0,0,0,1,True,False,False,False,False,False,True,False,-0.14470029813868113,Long-term Relationship
+35,46,0,1,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,True,False,False,1.221286263733529,Friendship
+27,48,1,1,False,False,True,False,True,False,False,False,False,False,False,0,1,1,1,1,1,1,6,False,True,False,False,False,True,False,False,0.7884544299806946,Casual Dating
+34,55,2,1,True,False,False,True,False,False,False,False,False,False,False,1,1,0,0,0,0,0,2,False,False,False,True,False,False,True,False,-0.9766478314590161,Casual Dating
+28,51,3,1,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,0,0,1,5,False,False,True,False,False,False,True,False,0.3893975226562335,Casual Dating
+20,77,2,0,False,True,False,False,False,False,False,False,False,False,True,0,0,0,0,1,1,0,2,True,False,False,False,False,False,False,True,-1.464603890679602,Marriage
+24,91,3,1,False,False,True,False,False,False,True,False,False,False,False,0,0,0,1,0,0,0,1,False,True,False,False,False,False,False,True,-0.26113216664716155,Marriage
+31,100,1,1,True,False,False,False,False,True,False,False,False,False,False,0,1,0,0,0,0,1,2,False,False,True,False,False,False,False,True,0.5432238578177782,Friendship
+19,19,0,0,False,True,False,False,False,False,False,False,False,False,True,0,0,0,0,1,1,1,3,True,False,False,False,True,False,False,False,-2.9231679369156667,Long-term Relationship
+31,26,1,2,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,True,False,False,1.7767921758108614,Marriage
+27,77,1,1,False,False,True,False,True,False,False,False,False,False,False,0,0,1,1,1,0,1,4,False,True,False,False,False,False,False,True,0.7671639231843559,Casual Dating
+21,80,0,2,False,False,True,True,False,False,False,False,False,False,False,0,1,0,1,1,0,1,4,True,False,False,False,False,False,False,True,2.099493143114272,Friendship
+35,56,2,1,False,True,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,True,False,1.5590355280172612,Long-term Relationship
+27,2,0,2,True,False,False,False,False,False,False,False,False,True,False,1,1,0,1,0,0,1,4,False,True,False,False,True,False,False,False,-0.534951118298838,Casual Dating
+31,40,0,0,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,True,False,False,-0.21236773548150634,Marriage
+23,85,1,0,False,False,True,True,False,False,False,False,False,False,False,0,1,1,1,0,1,1,5,False,True,False,False,False,False,False,True,0.30674058057612613,Casual Dating
+23,38,0,2,True,False,False,False,False,True,False,False,False,False,False,1,1,0,0,0,0,0,2,False,True,False,False,False,True,False,False,-0.31981714009656426,Long-term Relationship
+27,21,0,2,True,False,False,False,False,False,False,False,False,True,False,1,1,0,0,1,1,0,4,False,True,False,False,True,False,False,False,0.10677248384025279,Long-term Relationship
+23,30,3,0,False,False,True,False,False,False,False,True,False,False,False,1,0,1,1,1,0,1,5,False,True,False,False,False,True,False,False,-1.5508803729844003,Long-term Relationship
+34,39,3,2,True,False,False,False,False,False,False,False,False,False,True,1,0,0,1,1,0,1,4,False,False,False,True,False,True,False,False,0.7147211595509706,Casual Dating
+25,50,0,1,True,False,False,False,False,False,False,False,False,True,False,1,0,0,0,0,0,1,2,False,True,False,False,False,True,False,False,-1.145522463600882,Casual Dating
+21,66,1,2,False,True,False,False,True,False,False,False,False,False,False,1,1,1,1,1,0,1,6,True,False,False,False,False,False,True,False,2.6274075463362085,Marriage
+34,42,2,2,False,True,False,True,False,False,False,False,False,False,False,1,1,1,0,1,1,1,6,False,False,False,True,False,True,False,False,1.8168093120552518,Long-term Relationship
+21,96,1,2,False,False,True,False,True,False,False,False,False,False,False,0,1,1,0,0,1,1,4,True,False,False,False,False,False,False,True,2.639891965968243,Casual Dating
+25,60,1,2,True,False,False,False,False,False,False,False,False,False,True,1,0,0,0,0,1,0,2,False,True,False,False,False,False,True,False,0.4232312413276462,Long-term Relationship
+27,2,3,0,True,False,False,False,True,False,False,False,False,False,False,1,1,0,1,0,0,1,4,False,True,False,False,True,False,False,False,-2.9969599995884306,Long-term Relationship
+26,72,3,1,True,False,False,True,False,False,False,False,False,False,False,0,0,0,1,1,1,0,3,False,True,False,False,False,False,True,False,0.09790760443290913,Friendship
+22,1,1,0,False,True,False,False,False,False,True,False,False,False,False,0,0,0,0,0,1,0,1,True,False,False,False,True,False,False,False,-4.5318799858455465,Long-term Relationship
+29,18,1,0,False,False,True,False,False,False,False,False,True,False,False,0,0,0,0,0,1,0,1,False,False,True,False,True,False,False,False,-3.957706236563202,Marriage
+28,23,0,1,False,True,False,False,False,True,False,False,False,False,False,0,0,0,0,1,0,0,1,False,False,True,False,True,False,False,False,-2.5578271637765395,Casual Dating
+23,10,2,2,False,False,True,True,False,False,False,False,False,False,False,0,1,1,1,1,1,0,5,False,True,False,False,True,False,False,False,0.23562997973772842,Casual Dating
+32,53,1,1,False,True,False,False,False,False,True,False,False,False,False,0,1,0,1,1,1,0,4,False,False,False,True,False,False,True,False,-0.043434311096600925,Long-term Relationship
+33,4,1,1,False,False,True,False,False,False,False,True,False,False,False,0,1,1,0,1,1,1,5,False,False,False,True,True,False,False,False,-1.198024019477307,Friendship
+22,24,2,2,True,False,False,False,False,False,False,False,False,False,True,0,1,0,1,0,0,0,2,True,False,False,False,True,False,False,False,-0.7926661100937891,Casual Dating
+32,31,1,0,False,False,True,False,False,False,False,False,False,False,True,1,1,0,1,1,1,1,6,False,False,False,True,False,True,False,False,-1.016723759946446,Long-term Relationship
+19,21,3,1,True,False,False,False,False,True,False,False,False,False,False,0,0,1,1,0,0,1,3,True,False,False,False,True,False,False,False,-1.6246136434141243,Friendship
+24,81,1,2,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,0,6,False,True,False,False,False,False,False,True,3.134031442761807,Casual Dating
+21,1,3,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,True,False,False,False,0.9324190151015312,Friendship
+24,65,3,1,False,False,True,False,False,False,False,False,False,True,False,0,1,0,0,1,1,1,4,False,True,False,False,False,False,True,False,0.3618648060438775,Friendship
+34,76,1,1,False,False,True,False,True,False,False,False,False,False,False,0,1,0,1,1,0,1,4,False,False,False,True,False,False,False,True,0.7333889967559828,Marriage
+21,67,2,0,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,0,1,1,6,True,False,False,False,False,False,True,False,0.19917359147498914,Casual Dating
+19,19,0,1,False,True,False,False,False,False,False,False,False,False,True,0,1,0,0,0,1,0,2,True,False,False,False,True,False,False,False,-2.192545182880451,Casual Dating
+33,3,1,2,True,False,False,False,False,False,False,False,False,False,True,1,0,0,0,1,1,1,4,False,False,False,True,True,False,False,False,-0.5011761918704647,Casual Dating
+18,37,2,1,False,False,True,False,False,False,False,False,False,False,True,0,0,0,0,1,0,1,2,True,False,False,False,False,True,False,False,-1.5845965071697337,Casual Dating
+29,96,1,1,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,False,True,2.910032585152189,Friendship
+26,81,1,1,False,True,False,False,False,False,False,True,False,False,False,0,0,1,1,1,1,1,5,False,True,False,False,False,False,False,True,1.4026453155074297,Friendship
+24,98,2,0,False,False,True,False,False,False,False,False,True,False,False,1,1,0,1,1,1,1,6,False,True,False,False,False,False,False,True,1.2461963107545584,Casual Dating
+22,33,3,2,False,False,True,False,False,False,True,False,False,False,False,1,0,1,1,0,1,1,5,True,False,False,False,False,True,False,False,1.012453287590312,Long-term Relationship
+22,10,3,2,False,False,True,False,False,False,False,False,False,False,True,0,1,0,1,0,1,0,3,True,False,False,False,True,False,False,False,-0.7651333934814332,Friendship
+24,52,2,1,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,True,False,1.4239358223037684,Marriage
+29,29,1,0,True,False,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,False,False,True,False,False,True,False,False,-0.583891926193612,Friendship
+26,82,1,1,True,False,False,False,False,False,False,False,True,False,False,0,1,0,0,0,0,0,1,False,True,False,False,False,False,False,True,-0.5651065045025206,Casual Dating
+20,25,1,1,False,False,True,False,False,False,True,False,False,False,False,0,0,0,0,0,1,0,1,True,False,False,False,True,False,False,False,-2.490277310919793,Friendship
+29,95,0,1,True,False,False,True,False,False,False,False,False,False,False,1,0,1,1,1,0,1,5,False,False,True,False,False,False,False,True,1.8754942855046544,Marriage
+30,55,1,1,True,False,False,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,1.5252606015888879,Long-term Relationship
+21,78,0,0,True,False,False,False,False,False,False,True,False,False,False,0,1,0,0,0,1,0,2,True,False,False,False,False,False,False,True,-1.4308289642512286,Casual Dating
+24,10,3,2,True,False,False,False,False,False,False,False,True,False,False,0,1,1,1,1,1,1,6,False,True,False,False,True,False,False,False,0.7360116663473092,Marriage
+34,98,3,2,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,4.2085868786537315,Friendship
+35,88,3,2,False,False,True,False,False,False,False,True,False,False,False,1,1,0,1,1,1,1,6,False,False,False,True,False,False,False,True,3.3704559277604194,Casual Dating
+31,61,2,1,True,False,False,False,False,False,False,False,True,False,False,0,1,1,0,0,1,0,3,False,False,True,False,False,False,True,False,-0.2736165862791961,Casual Dating
+29,40,3,1,False,True,False,False,False,False,False,False,False,False,True,0,1,1,1,0,1,1,5,False,False,True,False,False,True,False,False,0.017873331944128268,Marriage
+22,89,3,1,True,False,False,False,False,False,False,False,False,False,True,1,1,1,1,1,0,1,6,True,False,False,False,False,False,False,True,2.173226413543996,Long-term Relationship
+19,79,2,2,False,False,True,False,False,False,False,False,True,False,False,1,1,1,0,1,1,1,6,True,False,False,False,False,False,False,True,3.0664815899050604,Long-term Relationship
+21,72,0,2,True,False,False,False,True,False,False,False,False,False,False,0,0,1,0,0,0,0,1,True,False,False,False,False,False,True,False,0.3281486718585438,Casual Dating
+33,40,1,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,0,0,0,4,False,False,False,True,False,True,False,False,0.7484960859793437,Long-term Relationship
+34,32,0,1,False,True,False,False,False,False,False,False,False,True,False,1,1,1,0,1,1,0,5,False,False,False,True,False,True,False,False,-0.2523260794828574,Long-term Relationship
+34,90,1,2,True,False,False,False,False,False,False,False,False,True,False,1,1,0,1,0,1,1,5,False,False,False,True,False,False,False,True,2.937624094007585,Long-term Relationship
+28,82,3,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,0,1,0,1,5,False,False,True,False,False,False,False,True,2.667424682580599,Friendship
+27,22,3,1,True,False,False,False,False,False,False,False,True,False,False,1,1,0,0,0,0,0,2,False,True,False,False,True,False,False,False,-2.0912204035953317,Casual Dating
+20,67,2,2,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,0,1,6,True,False,False,False,False,False,True,False,2.661182472764582,Long-term Relationship
+29,73,0,2,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,3.364213717944402,Friendship
+34,100,0,2,False,True,False,False,False,True,False,False,False,False,False,1,0,0,1,0,0,0,2,False,False,False,True,False,False,False,True,1.7742282984625741,Friendship
+30,31,0,2,False,False,True,False,False,True,False,False,False,False,False,1,0,1,1,0,0,0,3,False,False,True,False,False,True,False,False,-0.055859938485595895,Casual Dating
+28,44,0,1,False,False,True,False,False,True,False,False,False,False,False,1,1,1,1,0,0,0,4,False,False,True,False,False,True,False,False,-0.3474086489519597,Friendship
+23,41,1,1,False,True,False,False,False,False,False,False,False,True,False,0,0,1,0,0,0,0,1,False,True,False,False,False,True,False,False,-1.949878488065822,Friendship
+24,41,2,2,False,True,False,False,False,False,False,False,False,True,False,0,0,0,0,0,1,0,1,False,True,False,False,False,True,False,False,-0.7188740474210256,Long-term Relationship
+28,66,2,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,3.1277892329457893,Marriage
+21,8,2,2,False,True,False,True,False,False,False,False,False,False,False,0,0,0,0,1,0,1,2,True,False,False,False,True,False,False,False,-1.3330649329477604,Long-term Relationship
+26,41,2,0,False,True,False,False,False,False,False,False,False,False,True,0,1,1,1,1,0,0,4,False,True,False,False,False,True,False,False,-1.6797378688818756,Casual Dating
+26,59,0,1,True,False,False,False,True,False,False,False,False,False,False,1,0,1,0,0,0,0,2,False,True,False,False,False,False,True,False,-0.8415481257455233,Long-term Relationship
+35,89,1,1,True,False,False,False,False,False,True,False,False,False,False,0,0,1,0,0,0,0,1,False,False,False,True,False,False,False,True,-0.32868201950390796,Long-term Relationship
+24,90,2,2,False,False,True,False,False,False,True,False,False,False,False,0,1,0,0,0,0,0,1,False,True,False,False,False,False,False,True,0.9360973475692613,Friendship
+32,40,1,0,False,False,True,False,False,False,False,True,False,False,False,1,1,0,1,1,0,1,5,False,False,False,True,False,True,False,False,-1.213131108700668,Casual Dating
+20,22,2,0,False,True,False,False,False,True,False,False,False,False,False,0,1,1,1,1,0,1,5,True,False,False,False,True,False,False,False,-1.821079784411386,Friendship
+33,26,0,1,False,False,True,False,True,False,False,False,False,False,False,0,0,0,1,0,1,1,3,False,False,False,True,False,True,False,False,-1.4557390112722581,Friendship
+21,66,2,1,False,True,False,False,False,True,False,False,False,False,False,0,0,0,1,0,1,1,3,True,False,False,False,False,False,True,False,-0.10474195413733012,Long-term Relationship
+32,47,2,0,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,True,False,False,0.024056749517106013,Friendship
+27,75,2,0,True,False,False,False,True,False,False,False,False,False,False,1,0,0,0,0,0,1,2,False,True,False,False,False,False,True,False,-1.5321537435363484,Marriage
+26,19,1,1,False,False,True,False,False,True,False,False,False,False,False,1,1,1,1,0,1,1,6,False,True,False,False,True,False,False,False,-0.19101843644212801,Casual Dating
+24,21,0,0,True,False,False,False,False,False,False,False,False,False,True,0,0,0,1,0,0,0,1,False,True,False,False,True,False,False,False,-3.856381457278083,Marriage
+19,82,3,1,False,False,True,False,False,False,False,True,False,False,False,0,1,1,1,1,1,0,5,True,False,False,False,False,False,False,True,1.4364202419358028,Friendship
+20,90,2,0,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,1.4763785859371537,Casual Dating
+20,28,2,0,True,False,False,False,False,False,False,False,False,True,False,1,1,0,1,0,1,1,5,True,False,False,False,False,True,False,False,-1.6184302258411465,Friendship
+30,57,1,1,False,True,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,1.5928104544456343,Marriage
+25,86,0,2,False,False,True,False,False,False,False,False,False,False,True,0,0,0,1,0,1,0,2,False,True,False,False,False,False,False,True,1.3013793284653494,Marriage
+31,46,3,1,False,True,False,False,True,False,False,False,False,False,False,1,0,0,0,1,0,0,2,False,False,True,False,False,True,False,False,-1.280622169314375,Casual Dating
+21,26,1,0,False,True,False,False,False,False,False,False,True,False,False,1,1,0,0,1,1,1,5,True,False,False,False,False,True,False,False,-1.6859800786978927,Long-term Relationship
+32,22,1,0,False,True,False,False,False,False,True,False,False,False,False,1,0,0,1,0,1,0,3,False,False,False,True,True,False,False,False,-2.8218431576305476,Friendship
+18,8,3,2,False,False,True,True,False,False,False,False,False,False,False,0,1,0,0,0,0,0,1,True,False,False,False,True,False,False,False,-1.8334466195573413,Friendship
+31,35,1,0,True,False,False,False,False,False,False,False,False,False,True,0,1,0,0,1,0,0,2,False,False,True,False,False,True,False,False,-2.8831508006712765,Marriage
+19,17,3,0,False,False,True,True,False,False,False,False,False,False,False,1,0,0,0,0,0,0,1,True,False,False,False,True,False,False,False,-3.991481162991575,Friendship
+26,53,2,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,0,0,1,5,False,True,False,False,False,False,True,False,1.6879518161577762,Friendship
+28,58,0,1,False,True,False,False,False,False,False,True,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,1.6265853808740074,Long-term Relationship
+32,53,1,2,True,False,False,False,True,False,False,False,False,False,False,1,1,1,0,1,1,1,6,False,False,False,True,False,False,True,False,2.188333502767357,Marriage
+33,70,0,1,False,True,False,False,False,False,False,False,True,False,False,0,1,0,0,0,0,0,1,False,False,False,True,False,False,True,False,-0.970405621642999,Casual Dating
+33,81,3,1,False,False,True,False,False,False,False,False,False,True,False,1,0,0,0,0,0,0,1,False,False,False,True,False,False,False,True,-0.5988814309308937,Marriage
+34,81,3,2,False,False,True,False,False,False,False,True,False,False,False,1,1,1,1,0,0,1,5,False,False,False,True,False,False,False,True,2.6336497561522263,Friendship
+34,61,3,2,False,False,True,False,False,False,False,True,False,False,False,1,0,0,1,0,0,0,2,False,False,False,True,False,False,True,False,0.4570061677560193,Marriage
+19,0,1,0,False,True,False,False,False,True,False,False,False,False,False,1,0,1,0,1,0,1,4,True,False,False,False,True,False,False,False,-3.0645098524451773,Casual Dating
+18,86,3,2,True,False,False,False,False,False,False,False,False,True,False,0,1,1,0,0,1,1,4,True,False,False,False,False,False,False,True,2.302142701684511,Friendship
+28,27,2,2,False,True,False,False,False,False,False,False,False,False,True,1,0,0,0,1,0,1,3,False,False,True,False,False,True,False,False,-0.19095964419908862,Casual Dating
+31,85,3,1,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,0,1,0,5,False,False,True,False,False,False,False,True,1.5377450212209225,Marriage
+25,64,0,0,False,True,False,False,False,False,True,False,False,False,False,0,0,1,0,1,0,0,2,False,True,False,False,False,False,True,False,-1.9036779342484536,Marriage
+19,56,1,2,False,True,False,False,True,False,False,False,False,False,False,1,1,1,1,1,0,1,6,True,False,False,False,False,False,True,False,2.2896582820524767,Casual Dating
+18,100,3,1,False,False,True,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,3.0451322908656824,Marriage
+30,2,0,2,False,False,True,False,False,False,False,True,False,False,False,1,0,1,0,1,0,1,4,False,False,True,False,True,False,False,False,-0.534951118298838,Casual Dating
+25,3,0,2,False,False,True,False,False,False,True,False,False,False,False,0,1,1,0,1,0,1,4,False,True,False,False,True,False,False,False,-0.5011761918704647,Friendship
+26,47,3,2,False,True,False,False,False,False,False,False,False,False,True,0,0,1,0,0,1,0,2,False,True,False,False,False,True,False,False,-0.015842802241205378,Long-term Relationship
+34,9,2,0,False,True,False,False,False,False,True,False,False,False,False,0,0,0,0,0,1,0,1,False,False,False,True,True,False,False,False,-4.261680574418561,Friendship
+29,15,0,2,True,False,False,False,False,False,False,False,False,False,True,0,0,0,0,1,0,1,2,False,False,True,False,True,False,False,False,-1.0966404479491478,Casual Dating
+23,100,3,0,True,False,False,False,False,False,False,False,False,True,False,0,1,0,1,1,0,0,3,False,True,False,False,False,False,False,True,-0.18739889621743744,Friendship
+27,31,2,0,True,False,False,False,False,False,True,False,False,False,False,0,0,0,0,1,1,1,3,False,True,False,False,False,True,False,False,-2.5178688197751886,Marriage
+33,18,0,1,False,False,True,False,True,False,False,False,False,False,False,1,1,0,1,1,1,1,6,False,False,False,True,True,False,False,False,-0.22479336287050133,Friendship
+19,0,1,2,True,False,False,False,False,False,False,False,False,True,False,0,0,0,0,1,1,0,2,True,False,False,False,True,False,False,False,-1.6032643443747459,Marriage
+35,76,0,0,True,False,False,False,False,False,False,False,False,False,True,0,1,1,0,1,0,0,3,False,False,False,True,False,False,False,True,-0.9979971304983943,Marriage
+33,67,3,0,False,False,True,False,False,False,False,False,False,False,True,0,1,0,1,0,1,1,4,False,False,False,True,False,False,True,False,-0.8015897817441724,Marriage
+18,36,2,2,False,False,True,False,True,False,False,False,False,False,False,1,1,0,1,1,1,1,6,True,False,False,False,False,True,False,False,1.6141597534850125,Long-term Relationship
+19,59,1,2,False,True,False,False,False,False,False,True,False,False,False,1,0,0,0,1,0,1,3,True,False,False,False,False,False,True,False,0.8898380015088537,Friendship
+25,98,0,1,False,False,True,False,True,False,False,False,False,False,False,1,0,0,0,1,0,1,3,False,True,False,False,False,False,False,True,0.9760556915706126,Friendship
+23,48,1,1,True,False,False,False,False,False,False,False,False,True,False,1,0,0,1,0,0,0,2,False,True,False,False,False,True,False,False,-1.2130723164576285,Long-term Relationship
+25,68,0,0,False,True,False,False,False,False,False,False,False,False,True,1,1,0,1,1,1,0,5,False,True,False,False,False,False,True,False,-0.2674331687062184,Long-term Relationship
+32,25,1,1,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,True,False,False,False,0.5120128087376918,Friendship
+26,47,0,2,False,True,False,True,False,False,False,False,False,False,False,0,0,1,1,0,0,0,2,False,True,False,False,False,True,False,False,-0.015842802241205378,Long-term Relationship
+31,64,0,2,False,False,True,False,False,False,False,False,True,False,False,0,0,0,0,0,0,1,1,False,False,True,False,False,False,True,False,0.057949260431558125,Friendship
+35,23,3,0,False,True,False,False,False,False,False,True,False,False,False,0,0,0,0,0,1,1,2,False,False,False,True,True,False,False,False,-3.288449917811755,Long-term Relationship
+35,11,1,1,True,False,False,False,False,False,False,False,False,False,True,1,1,1,0,1,0,1,5,False,False,False,True,True,False,False,False,-0.9615995344786945,Marriage
+29,19,2,0,False,True,False,False,True,False,False,False,False,False,False,0,0,1,0,0,0,0,1,False,False,True,False,True,False,False,False,-3.9239313101348285,Long-term Relationship
+32,17,1,2,False,True,False,False,False,False,False,False,True,False,False,0,1,1,1,1,1,0,5,False,False,False,True,True,False,False,False,0.472054464736341,Casual Dating
+26,10,3,0,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,1,0,1,6,False,True,False,False,True,False,False,False,-1.725997214942283,Friendship
+34,44,1,2,True,False,False,False,False,False,False,False,True,False,False,1,0,0,1,1,1,1,5,False,False,False,True,False,True,False,False,1.3839774783024175,Long-term Relationship
+18,86,1,0,False,False,True,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,1.3412788802236608,Long-term Relationship
+35,32,2,2,True,False,False,True,False,False,False,False,False,False,False,0,1,1,0,1,0,1,4,False,False,False,True,False,True,False,False,0.4782966745523581,Friendship
+33,69,2,0,False,False,True,False,False,False,False,True,False,False,False,1,0,1,0,0,0,1,3,False,False,False,True,False,False,True,False,-1.234421615497007,Marriage
+21,97,3,0,False,False,True,False,False,False,False,False,False,False,True,0,0,0,0,1,0,1,2,True,False,False,False,False,False,False,True,-0.789105362112138,Marriage
+23,89,1,0,True,False,False,False,False,False,False,False,False,True,False,0,0,1,0,1,1,0,3,False,True,False,False,False,False,False,True,-0.5589230869295426,Long-term Relationship
+20,58,3,0,False,False,True,True,False,False,False,False,False,False,False,1,1,0,0,1,0,0,3,True,False,False,False,False,False,True,False,-1.605945806209112,Casual Dating
+25,38,0,0,False,False,True,False,True,False,False,False,False,False,False,0,0,0,0,0,0,1,1,False,True,False,False,False,True,False,False,-3.282207707995738,Friendship
+26,99,2,1,True,False,False,True,False,False,False,False,False,False,False,0,0,0,0,1,0,0,1,False,True,False,False,False,False,False,True,0.009067244779823902,Friendship
+32,97,2,2,True,False,False,False,False,False,True,False,False,False,False,0,0,1,1,0,1,1,4,False,False,False,True,False,False,False,True,2.673666892396616,Long-term Relationship
+23,50,3,1,True,False,False,False,False,False,False,False,True,False,False,1,0,0,1,1,1,1,5,False,True,False,False,False,True,False,False,0.3556225962278603,Casual Dating
+22,18,0,2,False,True,False,False,False,False,False,True,False,False,False,1,0,0,1,0,1,0,3,True,False,False,False,True,False,False,False,-0.4949339820544475,Marriage
+34,74,1,1,False,True,False,False,True,False,False,False,False,False,False,0,1,1,0,1,1,1,5,False,False,False,True,False,False,True,False,1.166220830508817,Long-term Relationship
+31,69,2,0,True,False,False,False,False,False,False,False,True,False,False,1,1,1,0,0,0,1,4,False,False,True,False,False,False,True,False,-0.734039928887426,Long-term Relationship
+28,84,0,0,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,0,0,5,False,False,True,False,False,False,False,True,0.2729656541477528,Friendship
+34,22,3,2,True,False,False,True,False,False,False,False,False,False,False,0,0,1,0,0,1,0,2,False,False,False,True,True,False,False,False,-0.8602159629505355,Casual Dating
+32,59,3,1,False,False,True,False,False,False,True,False,False,False,False,1,0,1,0,1,1,1,5,False,False,False,True,False,False,True,False,0.6595969340832191,Friendship
+30,47,0,0,False,True,False,True,False,False,False,False,False,False,False,0,1,0,0,1,0,0,2,False,False,True,False,False,True,False,False,-2.477851683530798,Long-term Relationship
+23,51,0,1,False,False,True,False,False,False,False,False,False,True,False,0,0,0,1,1,1,1,4,False,True,False,False,False,False,True,False,-0.11098416395334733,Marriage
+18,38,2,0,False,True,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,0,6,True,False,False,False,False,True,False,False,-0.7802992749478338,Casual Dating
+33,10,2,1,True,False,False,False,True,False,False,False,False,False,False,1,0,1,1,1,1,1,6,False,False,False,True,True,False,False,False,-0.494992774297487,Casual Dating
+23,59,2,1,False,True,False,False,False,False,False,False,False,True,False,1,1,0,1,1,1,0,5,False,True,False,False,False,False,True,False,0.6595969340832191,Marriage
+27,64,1,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,0,1,6,False,True,False,False,False,False,True,False,2.5598576934794623,Friendship
+33,63,2,0,False,False,True,False,False,False,False,False,False,False,True,0,1,0,1,0,1,1,4,False,False,False,True,False,False,True,False,-0.9366894874576652,Long-term Relationship
+34,29,1,2,False,False,True,False,False,False,False,False,True,False,False,0,1,0,1,0,0,0,2,False,False,False,True,False,True,False,False,-0.6237914779519231,Long-term Relationship
+19,8,0,1,False,True,False,True,False,False,False,False,False,False,False,0,1,0,1,1,1,1,5,True,False,False,False,True,False,False,False,-1.0629243137638142,Casual Dating
+31,31,0,0,False,True,False,False,False,True,False,False,False,False,False,1,0,1,0,1,1,1,5,False,False,True,False,False,True,False,False,-1.517105446556027,Marriage
+24,45,3,2,False,False,True,False,False,False,False,False,True,False,False,0,0,0,0,1,0,0,1,False,True,False,False,False,True,False,False,-0.5837743417075327,Marriage
+32,11,2,1,True,False,False,False,False,False,False,False,False,True,False,0,0,0,0,1,1,1,3,False,False,False,True,True,False,False,False,-1.9623629076978562,Casual Dating
+18,52,2,2,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,2.6549402629485646,Casual Dating
+28,68,2,1,True,False,False,False,False,True,False,False,False,False,False,0,1,1,1,1,1,1,6,False,False,True,False,False,False,True,False,1.4639529585481585,Casual Dating
+24,48,0,1,True,False,False,False,False,False,False,False,True,False,False,0,1,0,1,0,0,1,3,False,True,False,False,False,True,False,False,-0.7126906298480478,Casual Dating
+29,38,0,2,False,False,True,True,False,False,False,False,False,False,False,0,1,1,1,1,1,0,5,False,False,True,False,False,True,False,False,1.1813279197321782,Casual Dating
+30,8,1,1,True,False,False,False,False,False,False,False,True,False,False,1,0,1,0,1,0,1,4,False,False,True,False,True,False,False,False,-1.563306000373395,Marriage
+34,23,2,1,False,False,True,False,False,False,False,False,False,True,False,0,0,0,1,0,0,0,1,False,False,False,True,True,False,False,False,-2.5578271637765395,Casual Dating
+30,76,1,2,False,True,False,False,False,False,True,False,False,False,False,0,1,0,1,1,0,1,4,False,False,True,False,False,False,False,True,1.9643934374007792,Marriage
+33,47,2,0,False,True,False,False,False,False,False,False,True,False,False,1,0,0,0,0,0,0,1,False,False,False,True,False,True,False,False,-2.978233370140379,Marriage
+29,89,0,2,True,False,False,False,True,False,False,False,False,False,False,1,1,0,1,1,1,0,5,False,False,True,False,False,False,False,True,2.903849167579212,Casual Dating
+21,42,1,0,False,False,True,False,False,False,False,True,False,False,False,0,0,0,0,0,0,1,1,True,False,False,False,False,True,False,False,-3.147108002282245,Friendship
+33,55,0,2,False,False,True,False,False,True,False,False,False,False,False,0,1,1,0,0,0,1,3,False,False,False,True,False,False,True,False,0.7547382957953609,Casual Dating
+27,2,1,1,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,True,False,False,True,False,False,False,-0.26481049911489185,Casual Dating
+28,25,1,1,True,False,False,False,True,False,False,False,False,False,False,1,0,1,0,0,0,1,3,False,False,True,False,True,False,False,False,-1.4895139377006315,Marriage
+33,92,0,2,False,False,True,False,False,False,False,False,True,False,False,0,1,1,1,1,0,0,4,False,False,False,True,False,False,False,True,2.50479226025475,Casual Dating
+35,41,3,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,0,0,1,5,False,False,False,True,False,True,False,False,1.2826526990172977,Casual Dating
+20,91,1,1,True,False,False,False,False,False,False,False,True,False,False,1,1,1,1,0,1,1,6,True,False,False,False,False,False,False,True,2.2407762664007427,Casual Dating
+29,12,1,2,False,True,False,False,False,False,False,False,False,False,True,0,1,0,0,0,1,0,2,False,False,True,False,True,False,False,False,-1.1979652272342676,Marriage
+18,31,1,1,False,True,False,False,False,True,False,False,False,False,False,0,1,0,0,1,1,1,4,True,False,False,False,False,True,False,False,-0.7864826925208115,Casual Dating
+25,88,2,2,True,False,False,False,True,False,False,False,False,False,False,0,0,1,0,1,1,1,4,False,True,False,False,False,False,False,True,2.3696925545412575,Casual Dating
+18,67,0,0,False,False,True,False,False,False,False,False,True,False,False,0,1,0,0,0,0,1,2,True,False,False,False,False,False,True,False,-1.802353154963334,Casual Dating
+20,19,0,1,True,False,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,True,False,False,False,0.3093632501674528,Casual Dating
+22,51,1,1,False,True,False,False,False,False,False,True,False,False,False,0,0,0,1,0,0,0,1,True,False,False,False,False,False,True,False,-1.61212922378209,Marriage
+31,51,2,0,False,True,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,0.15915645523059885,Marriage
+18,26,1,0,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,True,False,False,-0.685216705478731,Marriage
+18,25,3,1,True,False,False,False,True,False,False,False,False,False,False,1,1,0,1,1,0,1,5,True,False,False,False,True,False,False,False,-0.48875056448146975,Long-term Relationship
+30,70,1,2,True,False,False,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,3.262888938659282,Long-term Relationship
+30,84,0,0,False,True,False,False,False,False,False,False,False,True,False,1,1,0,1,0,0,0,3,False,False,True,False,False,False,False,True,-0.7277977190714088,Long-term Relationship
+32,7,1,1,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,0,0,1,5,False,False,False,True,True,False,False,False,-1.0966992401921873,Long-term Relationship
+23,21,2,1,False,True,False,False,False,True,False,False,False,False,False,0,0,0,1,0,0,0,1,False,True,False,False,True,False,False,False,-2.625377016633286,Friendship
+27,41,0,1,False,True,False,False,False,False,False,False,True,False,False,0,0,1,1,1,1,1,5,False,True,False,False,False,True,False,False,0.05164825837250148,Casual Dating
+32,2,0,2,False,False,True,False,False,False,True,False,False,False,False,0,0,1,1,1,1,1,5,False,False,False,True,True,False,False,False,-0.034569431689257246,Long-term Relationship
+21,97,1,1,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,2.9438075115805624,Long-term Relationship
+25,82,0,2,False,False,True,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,False,True,3.6681880557997606,Long-term Relationship
+27,25,1,1,False,False,True,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,False,True,False,False,True,False,False,False,0.5120128087376918,Friendship
+24,12,0,0,False,False,True,True,False,False,False,False,False,False,False,1,0,1,0,0,0,0,2,False,True,False,False,True,False,False,False,-3.65997410852386,Marriage
+23,48,1,0,False,True,False,True,False,False,False,False,False,False,False,1,0,0,0,1,1,1,4,False,True,False,False,False,True,False,False,-1.4433133838832632,Long-term Relationship
+20,21,1,1,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,0,1,0,5,True,False,False,False,True,False,False,False,-0.6238502701949626,Long-term Relationship
+25,55,0,2,False,True,False,False,False,False,False,True,False,False,False,1,1,0,0,0,1,1,4,False,True,False,False,False,False,True,False,1.2551199824049417,Marriage
+35,40,0,2,False,True,False,True,False,False,False,False,False,False,False,1,1,0,0,0,0,1,3,False,False,False,True,False,True,False,False,0.24811439936976298,Long-term Relationship
+30,34,1,2,False,True,False,False,False,True,False,False,False,False,False,1,1,1,1,0,1,1,6,False,False,True,False,False,True,False,False,1.546609900628266,Casual Dating
+27,77,3,0,False,False,True,True,False,False,False,False,False,False,False,1,0,1,1,0,1,0,4,False,True,False,False,False,False,False,True,-0.46384051746044036,Casual Dating
+32,6,0,0,False,True,False,False,False,False,False,False,False,True,False,1,0,0,1,0,1,1,4,False,False,False,True,True,False,False,False,-2.8618602938749382,Friendship
+31,30,1,1,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,0,1,6,False,False,True,False,False,True,False,False,0.18050575426997695,Long-term Relationship
+35,56,0,2,False,False,True,False,True,False,False,False,False,False,False,1,1,1,1,1,0,1,6,False,False,False,True,False,False,True,False,2.2896582820524767,Long-term Relationship
+27,65,3,2,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,0,1,1,6,False,True,False,False,False,False,True,False,2.5936326199078352,Long-term Relationship
+24,37,2,0,True,False,False,True,False,False,False,False,False,False,False,1,1,0,0,0,1,1,4,False,True,False,False,False,True,False,False,-1.8148375745953684,Marriage
+35,44,0,0,False,True,False,False,False,False,False,False,True,False,False,1,0,1,0,0,0,0,2,False,False,False,True,False,True,False,False,-2.5791764628159175,Long-term Relationship
+24,89,2,2,False,True,False,False,True,False,False,False,False,False,False,0,0,0,0,0,1,0,1,False,True,False,False,False,False,False,True,0.9023224211408885,Marriage
+27,54,0,0,False,False,True,True,False,False,False,False,False,False,False,0,1,1,1,0,0,1,4,False,True,False,False,False,False,True,False,-1.240663825313024,Marriage
+35,89,1,2,False,False,True,False,False,False,False,False,True,False,False,0,0,0,0,0,0,1,1,False,False,False,True,False,False,False,True,0.9023224211408885,Casual Dating
+33,38,1,2,False,True,False,False,False,False,False,False,True,False,False,1,0,1,1,1,1,0,5,False,False,False,True,False,True,False,False,1.1813279197321782,Friendship
+33,98,1,2,True,False,False,False,False,False,False,True,False,False,False,1,0,1,0,0,1,1,4,False,False,False,True,False,False,False,True,2.7074418188249894,Friendship
+23,81,3,2,False,False,True,False,False,False,True,False,False,False,False,1,0,0,1,0,1,1,4,False,True,False,False,False,False,False,True,2.133268069542645,Long-term Relationship
+19,79,3,1,True,False,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,False,True,2.335858835869845,Friendship
+18,39,2,1,True,False,False,False,False,False,False,True,False,False,False,0,0,1,0,1,1,1,4,True,False,False,False,False,True,False,False,-0.5162832810938258,Casual Dating
+18,3,1,0,False,True,False,False,False,False,True,False,False,False,False,0,0,1,0,1,1,0,3,True,False,False,False,True,False,False,False,-3.463566759769638,Casual Dating
+29,56,1,2,False,True,False,False,True,False,False,False,False,False,False,0,0,0,1,0,0,0,1,False,False,True,False,False,False,True,False,-0.21225015099542754,Marriage
+28,39,0,0,True,False,False,True,False,False,False,False,False,False,False,0,0,0,0,0,1,0,1,False,False,True,False,False,True,False,False,-3.248432781567365,Casual Dating
+29,69,3,0,True,False,False,False,False,False,False,False,False,True,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,0.7671051309413164,Marriage
+23,0,3,2,False,False,True,False,False,True,False,False,False,False,False,1,0,0,0,0,1,0,2,False,True,False,False,True,False,False,False,-1.6032643443747459,Long-term Relationship
+20,36,0,2,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,0,0,5,True,False,False,False,False,True,False,False,1.1137780668754318,Long-term Relationship
+23,52,1,1,True,False,False,False,False,False,False,True,False,False,False,1,1,1,0,1,1,1,6,False,True,False,False,False,False,True,False,0.9235541356941874,Marriage
+19,16,2,0,False,True,False,False,False,False,True,False,False,False,False,0,1,1,1,1,1,1,6,True,False,False,False,True,False,False,False,-1.523347656372044,Long-term Relationship
+24,82,3,2,False,True,False,True,False,False,False,False,False,False,False,1,1,1,1,1,1,1,7,False,True,False,False,False,False,False,True,3.6681880557997606,Long-term Relationship
+34,7,3,2,False,False,True,False,False,False,False,True,False,False,False,1,0,1,1,1,1,1,6,False,False,False,True,True,False,False,False,0.6346868870621897,Marriage
+33,89,0,0,True,False,False,False,False,False,False,True,False,False,False,1,1,1,1,0,1,1,6,False,False,False,True,False,False,False,True,0.9422219728991997,Long-term Relationship
+29,44,0,0,True,False,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,True,False,False,-0.07726802976801372,Friendship
+19,11,0,1,False,False,True,True,False,False,False,False,False,False,False,0,0,1,1,1,1,1,5,True,False,False,False,True,False,False,False,-0.9615995344786945,Friendship
+21,55,1,1,True,False,False,True,False,False,False,False,False,False,False,1,1,1,0,0,1,1,5,True,False,False,False,False,False,True,False,0.5244972283697263,Casual Dating
+35,70,2,0,True,False,False,False,False,True,False,False,False,False,False,0,1,1,0,1,1,1,5,False,False,False,True,False,False,True,False,-0.199883315849472,Friendship
+26,79,3,0,False,True,False,False,False,False,False,False,False,False,True,1,1,1,1,1,1,1,7,False,True,False,False,False,False,False,True,1.1048543952250485,Casual Dating
+34,1,3,0,False,False,True,False,False,False,True,False,False,False,False,0,1,1,1,0,0,0,3,False,False,False,True,True,False,False,False,-3.5311166126263847,Long-term Relationship
+35,30,0,1,True,False,False,False,False,False,True,False,False,False,False,0,1,1,1,1,1,1,6,False,False,False,True,False,True,False,False,0.18050575426997695,Casual Dating
+21,15,2,0,False,False,True,False,True,False,False,False,False,False,False,1,0,0,1,1,1,1,5,True,False,False,False,True,False,False,False,-2.057504269409998,Long-term Relationship
+33,1,2,2,False,True,False,False,True,False,False,False,False,False,False,0,0,0,0,1,1,1,3,False,False,False,True,True,False,False,False,-1.0691077313367918,Casual Dating
+29,37,2,1,False,False,True,False,False,False,True,False,False,False,False,0,0,0,1,1,0,0,2,False,False,True,False,False,True,False,False,-1.5845965071697337,Friendship
+20,12,0,1,False,True,False,False,False,False,True,False,False,False,False,1,1,1,1,1,0,0,5,True,False,False,False,True,False,False,False,-0.9278246080503214,Long-term Relationship
+29,60,1,1,True,False,False,True,False,False,False,False,False,False,False,0,0,0,0,0,1,0,1,False,False,True,False,False,False,True,False,-1.3081548859267311,Long-term Relationship
+28,90,0,1,True,False,False,False,False,True,False,False,False,False,False,0,0,1,1,1,1,0,4,False,False,True,False,False,False,False,True,1.2062379667532077,Marriage
+18,77,3,1,True,False,False,False,False,True,False,False,False,False,False,0,0,0,1,0,0,1,2,True,False,False,False,False,False,False,True,-0.23359945003480564,Friendship
+29,14,2,1,False,False,True,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,True,False,True,False,False,False,0.14048861802558665,Long-term Relationship
+19,56,2,0,False,True,False,False,True,False,False,False,False,False,False,1,1,1,1,1,1,1,7,True,False,False,False,False,False,True,False,0.3280310873724648,Casual Dating
+35,11,1,0,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,0,6,False,False,False,True,True,False,False,False,-1.6922222885139098,Long-term Relationship
+29,63,2,2,True,False,False,False,False,False,False,False,True,False,False,1,1,0,0,0,1,0,3,False,False,True,False,False,False,True,False,1.0249377072223465,Casual Dating
+20,27,0,0,False,False,True,False,False,True,False,False,False,False,False,0,0,0,0,0,1,0,1,True,False,False,False,False,True,False,False,-3.653731898707843,Friendship
+28,3,2,2,False,True,False,False,False,False,False,False,False,False,True,0,1,1,1,0,0,1,4,False,False,True,False,True,False,False,False,-0.5011761918704647,Casual Dating
+28,45,1,2,True,False,False,False,False,False,False,True,False,False,False,1,0,1,1,1,1,1,6,False,False,True,False,False,True,False,False,1.9181340913403715,Marriage
+25,75,3,0,False,True,False,False,False,False,False,True,False,False,False,1,1,1,0,1,1,1,6,False,True,False,False,False,False,True,False,0.4693730029019748,Marriage
+32,35,3,0,False,True,False,False,True,False,False,False,False,False,False,0,0,1,1,0,0,1,3,False,False,False,True,False,True,False,False,-2.382769114061696,Casual Dating
+24,94,1,1,False,False,True,True,False,False,False,False,False,False,False,0,0,0,1,1,0,0,2,False,True,False,False,False,False,False,True,0.3405742992475389,Friendship
+35,98,0,1,False,False,True,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,2.9775824380089357,Casual Dating
+33,30,1,1,True,False,False,False,False,True,False,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,True,False,False,0.6808874408795578,Casual Dating
+30,56,1,1,False,False,True,False,False,False,False,False,False,False,True,0,0,0,1,0,1,1,3,False,False,True,False,False,False,True,False,-0.4424912184210621,Friendship
+32,47,2,2,True,False,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,True,False,False,2.4860656308066984,Casual Dating
+33,89,0,0,False,True,False,False,False,False,True,False,False,False,False,0,0,0,0,1,0,0,1,False,False,False,True,False,False,False,True,-1.5596864601487044,Long-term Relationship
+34,3,3,2,True,False,False,False,False,False,False,False,False,True,False,1,0,0,0,0,0,0,1,False,False,False,True,True,False,False,False,-2.0023212516992075,Marriage
+18,96,2,2,True,False,False,False,True,False,False,False,False,False,False,1,1,1,0,1,1,1,6,True,False,False,False,False,False,False,True,3.640655339187405,Marriage
+34,12,1,2,True,False,False,False,False,False,False,False,True,False,False,1,1,0,0,0,0,0,2,False,False,False,True,True,False,False,False,-1.1979652272342676,Long-term Relationship
+27,92,1,2,False,True,False,False,False,False,False,True,False,False,False,0,1,0,0,0,1,1,3,False,True,False,False,False,False,False,True,2.004410573645169,Marriage
+30,65,0,2,False,True,False,False,False,False,False,False,True,False,False,1,1,1,1,1,1,1,7,False,False,True,False,False,False,True,False,3.0940143065174164,Marriage
+33,93,1,2,False,True,False,False,False,False,True,False,False,False,False,1,1,1,1,1,1,1,7,False,False,False,True,False,False,False,True,4.039712246511866,Marriage
+32,71,0,0,True,False,False,False,True,False,False,False,False,False,False,0,1,1,0,1,1,0,4,False,False,False,True,False,False,True,False,-0.6664900760306796,Marriage
+24,77,3,0,True,False,False,False,False,True,False,False,False,False,False,1,1,0,1,1,1,1,6,False,True,False,False,False,False,False,True,0.5369228557587212,Friendship

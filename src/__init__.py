@@ -1,1 +1,1 @@
-"""Project source package."""
+"""Dating-App ML POC — source package."""

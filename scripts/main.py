@@ -1,169 +1,81 @@
+"""
+Main pipeline entry point.
+
+Workflow:
+1. Load the models from `src.config.MODELS`.
+2. Load the stratified split via `src.data.load_dataset_split()`.
+3. Compute test-set metrics via `src.metrics.compute_all_metrics()`.
+4. Persist metrics to `results/model_metrics.csv`.
+5. Generate the three Deliverable-4 plots (idempotent).
+6. Optionally launch the Streamlit app (skipped with --no-app).
+
+Run:
+    python scripts/main.py            # full pipeline + Streamlit
+    python scripts/main.py --no-app   # full pipeline, no Streamlit launch
+"""
 from __future__ import annotations
 
-import importlib.util
-import os
+import argparse
 import subprocess
 import sys
 from pathlib import Path
-from typing import Any
 
-from dotenv import load_dotenv
+# Allow `python scripts/main.py` to resolve `src.*` imports even when the
+# script is executed from the repo root or anywhere else.
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
-
-def _load_module(module_name: str, module_path: Path) -> Any:
-    spec = importlib.util.spec_from_file_location(module_name, module_path)
-    if spec is None or spec.loader is None:
-        raise ImportError(f"Could not load module `{module_name}` from {module_path}")
-
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+from src.config import METRICS_FILE  # noqa: E402
+from src.metrics import compute_all_metrics  # noqa: E402
 
 
-SCRIPT_DIR = Path(__file__).resolve().parent
+def run_pipeline() -> None:
+    """Train every registered model and persist the metrics table."""
+    print("[1/3] Computing model metrics on stratified 80/20 split...")
+    metrics = compute_all_metrics()
+    print(metrics.to_string(index=False))
 
-config = _load_module("project_config", SCRIPT_DIR.parent / "src" / "config.py")
-sys.modules["config"] = config
-load_dotenv(config.ENV_FILE)
-PROJECT_ROOT = config.PROJECT_ROOT
-SRC_DIR = config.SRC_DIR
-APP_ENTRYPOINT = config.APP_ENTRYPOINT
-MODELS = config.MODELS
-STREAMLIT_HOST = config.STREAMLIT_HOST
-STREAMLIT_PORT = config.STREAMLIT_PORT
+    METRICS_FILE.parent.mkdir(parents=True, exist_ok=True)
+    metrics.to_csv(METRICS_FILE, index=False)
+    print(f"[2/3] Saved metrics to {METRICS_FILE}")
 
-data_module = _load_module("project_data", SRC_DIR / "data.py")
-metrics_module = _load_module("project_metrics", SRC_DIR / "metrics.py")
-model_io_module = _load_module("project_model_io", SRC_DIR / "model_io.py")
-results_module = _load_module("project_results", SRC_DIR / "results.py")
-
-load_dataset_split = data_module.load_dataset_split
-compute_metrics = metrics_module.compute_metrics
-load_model = model_io_module.load_model
-write_metrics = results_module.write_metrics
+    print("[3/3] Generating Deliverable-4 plots...")
+    plot_script = ROOT / "scripts" / "generate_deliverable4_plots.py"
+    subprocess.run([sys.executable, str(plot_script)], check=True)
 
 
-def _validate_models_config() -> None:
-    if not MODELS:
-        raise ValueError("config.MODELS is empty. Add your trained models first.")
-
-    for model_key, model_config in MODELS.items():
-        if "path" not in model_config:
-            raise ValueError(
-                f"Missing `path` for model `{model_key}` in config.MODELS."
-            )
-
-
-def _validate_app_entrypoint() -> None:
-    app_module = _load_module("project_app", APP_ENTRYPOINT)
-    if not hasattr(app_module, "build_app") or not callable(app_module.build_app):
-        raise TypeError("app.build_app must be a callable Streamlit entry point.")
-
-
-def _streamlit_env() -> dict[str, str]:
-    env = os.environ.copy()
-    pythonpath_entries = [str(SRC_DIR)]
-    existing_pythonpath = env.get("PYTHONPATH", "")
-    if existing_pythonpath:
-        pythonpath_entries.append(existing_pythonpath)
-
-    env["PYTHONPATH"] = os.pathsep.join(pythonpath_entries)
-    return env
-
-
-def _load_dataset() -> tuple[Any, Any, Any, Any]:
-    dataset_split = load_dataset_split()
-    if not isinstance(dataset_split, tuple) or len(dataset_split) != 4:
-        raise ValueError(
-            "data.load_dataset_split() must return exactly four values: "
-            "(X_train, X_test, y_train, y_test)."
-        )
-
-    return dataset_split
-
-
-def _evaluate_models(X_test: Any, y_test: Any) -> list[dict[str, object]]:
-    rows: list[dict[str, object]] = []
-
-    for model_key, model_config in MODELS.items():
-        model = load_model(Path(model_config["path"]))
-
-        if not hasattr(model, "predict"):
-            raise TypeError(
-                f"Loaded object for model `{model_key}` does not expose a `predict` method."
-            )
-
-        y_pred = model.predict(X_test)
-        metrics = compute_metrics(y_test, y_pred)
-
-        if not isinstance(metrics, dict) or not metrics:
-            raise ValueError(
-                "metrics.compute_metrics() must return a non-empty dictionary."
-            )
-
-        row: dict[str, object] = {
-            "model_key": model_key,
-            "model_name": model_config.get("name", model_key),
-            "model_path": str(model_config["path"]),
-        }
-
-        for metric_name, metric_value in metrics.items():
-            row[metric_name] = float(metric_value)
-
-        rows.append(row)
-
-    return rows
-
-
-def _launch_streamlit() -> None:
-    if not APP_ENTRYPOINT.exists():
-        raise FileNotFoundError(f"Streamlit entry point not found: {APP_ENTRYPOINT}")
-
-    subprocess.run(
-        [
-            sys.executable,
-            "-m",
-            "streamlit",
-            "run",
-            str(APP_ENTRYPOINT),
-            "--server.address",
-            STREAMLIT_HOST,
-            "--server.port",
-            str(STREAMLIT_PORT),
-        ],
-        check=True,
-        cwd=PROJECT_ROOT,
-        env=_streamlit_env(),
-    )
+def launch_streamlit() -> None:
+    """Hand off to Streamlit. Replaces this process so Ctrl-C goes to Streamlit."""
+    app_file = ROOT / "src" / "app.py"
+    print(f"Launching Streamlit: streamlit run {app_file}")
+    # Use subprocess so the user can Ctrl-C cleanly without leaving Python.
+    subprocess.run(["streamlit", "run", str(app_file)], check=True)
 
 
 def main() -> None:
-    _validate_app_entrypoint()
-    _validate_models_config()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--no-app",
+        action="store_true",
+        help="Run the pipeline only; do not launch the Streamlit dashboard.",
+    )
+    args = parser.parse_args()
+
+    run_pipeline()
+
+    if args.no_app:
+        print("Pipeline complete (Streamlit launch skipped).")
+        return
 
     try:
-        _, X_test, _, y_test = _load_dataset()
-    except NotImplementedError as exc:
-        raise NotImplementedError(
-            "Dataset loading is still a template placeholder. "
-            "Implement data.load_dataset_split()."
-        ) from exc
-
-    try:
-        metrics_rows = _evaluate_models(X_test, y_test)
-    except NotImplementedError as exc:
-        raise NotImplementedError(
-            "Metric computation is still a template placeholder. "
-            "Implement metrics.compute_metrics()."
-        ) from exc
-
-    metrics_df = write_metrics(metrics_rows)
-
-    print("Model evaluation completed. Metrics saved to results/model_metrics.csv")
-    print(metrics_df.to_string(index=False))
-    print(f"\nLaunching Streamlit on http://{STREAMLIT_HOST}:{STREAMLIT_PORT} ...")
-
-    _launch_streamlit()
+        launch_streamlit()
+    except FileNotFoundError:
+        print(
+            "Streamlit is not installed. Install with `pip install streamlit` "
+            "or re-run with --no-app."
+        )
+        sys.exit(1)
 
 
 if __name__ == "__main__":
